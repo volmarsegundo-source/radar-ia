@@ -1,0 +1,183 @@
+RAFA: Oi, gente, aqui é o Rafa, e este é o Radar de IA e Tecnologia, com as notícias de vinte e três a trinta de novembro. Semana de Ação de Graças nos Estados Unidos, mas pelo jeito a inteligência artificial não tirou folga.
+
+CAMILA: Oi, eu sou a Camila. E já aviso: o Rafa e eu somos apresentadores virtuais, com vozes geradas por inteligência artificial. Prazer, de máquina para gente.
+
+RAFA: O combinado de hoje é simples. Primeiro um passeio pela IA no mundo, depois um mergulho em engenharia de software e em arquitetura empresarial. Sempre que aparecer um termo novo, a Camila explica sem pressa.
+
+CAMILA: E a gente cita a fonte e a data de cada notícia, com as ressalvas quando houver. Os links ficam nas notas do episódio, no aplicativo.
+
+RAFA: Outra coisa: depois das notícias que mais mexem com cliente, eu pergunto qual é o recado, e a Camila responde sempre começando com "Insight para levar ao cliente". Isso é leitura editorial do programa, não a posição oficial de empresa nenhuma, tá?
+
+CAMILA: Isso. Fato vem da fonte, insight é opinião informada nossa. E só fonte pública, nada interno ou confidencial.
+
+RAFA: E um gancho da semana passada: a gente falou do Agent ID da Microsoft e do firewall de MCP. Pois é, o Google respondeu esta semana. Mas isso fica para o segundo bloco.
+
+# Bloco 1 — Visão geral da IA no mundo
+
+RAFA: Vamos começar pelo dinheiro, que a semana teve cheque grande. A Sierra, startup de agentes de IA para empresas, anunciou no dia vinte e três, no blog da própria empresa, que está levantando um bilhão e setecentos e cinquenta milhões de dólares.
+
+CAMILA: A avaliação seria de trinta bilhões de dólares, com liderança da Greenoaks e da Lightspeed. Dois termos aí. Rodada é quando a empresa vende uma fatia nova para investidores. Avaliação é o preço que esses investidores dão para a empresa inteira.
+
+RAFA: Trinta bilhões. E em maio, segundo o próprio site deles, estava em mais de quinze. Dobrou em seis meses?
+
+CAMILA: Pelo que a empresa publicou, sim, mais ou menos. Mas repara que tudo isso é dado da Sierra, inclusive os mais de quatrocentos milhões de dólares de ARR. ARR é a receita anual recorrente, quanto a empresa fatura por ano se mantiver o ritmo de hoje.
+
+RAFA: Pitada de sal, então. E tem algo no modelo de cobrança deles que chamou atenção, né?
+
+CAMILA: Tem. Eles dizem que cobram por resultado, e não por uso ou por token. Em vez de pagar pelo volume que o agente processa, o cliente paga quando o problema é resolvido. É como pagar o encanador pelo vazamento consertado, e não pela hora.
+
+RAFA: Gostei da analogia. E o recado para o cliente?
+
+CAMILA: Insight para levar ao cliente: pergunte como cada fornecedor de agentes cobra e o que acontece com a conta se o uso dobrar. Cobrança por resultado, por token e por cota se comportam de jeitos muito diferentes, e o orçamento só fecha se o cliente souber qual delas está comprando.
+
+RAFA: Mudando de assunto, mas ainda no mesmo universo de grana: hoje, trinta, começa a re:Invent, a conferência anual da Amazon Web Services, em Las Vegas. Li na TechTimes, de hoje, que o Sam Altman, da OpenAI, está na lista de palestrantes do keynote do CEO da AWS, na terça.
+
+CAMILA: Keynote é a palestra de abertura, onde as empresas costumam soltar os anúncios grandes. E atenção: a própria AWS não disse o que o Altman vai falar, e a TechTimes diz que nada publicado antes do evento confirma lançamento, preço ou região. Por enquanto é prévia, não notícia feita.
+
+RAFA: Mas por que o Altman estaria lá?
+
+CAMILA: O contexto, segundo a mesma reportagem, é que em fevereiro a Amazon anunciou que investiria cinquenta bilhões de dólares na OpenAI, e a OpenAI usaria cerca de dois gigawatts de chips Trainium, os chips próprios da Amazon. Gigawatt é medida de potência elétrica, ou seja, é o tamanho da fome de energia.
+
+RAFA: Então a gente fica de olho na semana que vem. Anotado como sinal para acompanhar.
+
+CAMILA: Anotado.
+
+RAFA: Agora uma que parece ficção científica. O The Decoder contou, no dia vinte e cinco, que o vice-presidente de pesquisa do Google DeepMind, Koray Kavukcuoglu, disse num podcast da própria empresa que agentes de IA já controlam parte do orçamento de computação dos experimentos dos próximos modelos Gemini.
+
+CAMILA: Traduzindo: em vez de um pesquisador decidir cada teste, agentes decidem onde gastar o poder de computação do laboratório. Só que ele não disse quanto, nem quais experimentos. E falou que a automação completa da pesquisa de IA ainda está longe. Eu vi isso por um agregador, então vale conferir o original.
+
+RAFA: Menos "as máquinas assumiram" e mais "estão ajudando a organizar a fila".
+
+CAMILA: Isso. E lembrando que o que a empresa conta do próprio trabalho é narrativa dela, não auditoria.
+
+RAFA: Falando em regra, quarta-feira, dois de dezembro, termina um prazo na União Europeia. Quem explica?
+
+CAMILA: Eu. A lei europeia de IA pede que quem fornece sistemas geradores de conteúdo marque o que sai deles de forma legível por máquina, tipo uma marca d'água digital. Sistemas que já estavam no mercado antes de dois de agosto ganharam uma carência, e ela acaba dia dois. É o que resume o AIToolsRecap, de hoje, que diz se basear no FAQ da Comissão Europeia. Mas é leitura de agregador, tá?
+
+RAFA: E quem só publica conteúdo gerado por IA, sem fabricar a ferramenta?
+
+CAMILA: Aí é outra obrigação: avisar o público. Segundo o mesmo resumo, vale desde agosto, sem carência, e a Comissão entende que a marca d'água da ferramenta não basta como aviso.
+
+RAFA: Isso pega muita empresa com marketing e atendimento usando IA. Qual é o recado?
+
+CAMILA: Insight para levar ao cliente: pergunte quem na empresa publica texto, imagem ou áudio gerado por IA e como o público é avisado. Se a resposta for "a ferramenta já põe marca d'água", vale checar com o jurídico, porque, segundo esse resumo, a marca da ferramenta não cumpre o dever de quem publica.
+
+# Bloco 2 — Aprofundamento: engenharia de software e arquitetura empresarial
+
+RAFA: Entrando no segundo bloco. Todo mundo escolhe modelo, mas pouca gente lembra que modelo também se aposenta. Hoje, trinta de novembro, segundo o guia da DeepSweep, que consultou as páginas dos fornecedores, a Anthropic desliga o Claude Sonnet quatro ponto cinco.
+
+CAMILA: E não é só a Anthropic. Pelo mesmo guia, a partir de primeiro de dezembro o Google passa a encaminhar chamadas do Gemini dois ponto cinco Pro e do Flash para modelos mais novos, e a OpenAI encerra a família GPT cinco e os modelos o três até onze de dezembro.
+
+RAFA: Encaminhar chamadas? O Google troca o modelo por baixo dos panos?
+
+CAMILA: Pelo guia, o identificador antigo continua funcionando, mas responde com outro modelo. Quem não escolheu a troca pode ver mudança de qualidade, custo e velocidade. É o restaurante trocar o fornecedor do seu prato favorito sem mexer no cardápio. Importante: o guia é de terceiro, e os nomes dos substitutos precisam ser conferidos nas páginas oficiais.
+
+RAFA: E o preço introdutório do Gemini Carbon, que a gente comentou na semana de dezesseis? Era até hoje, se eu lembro bem.
+
+CAMILA: Era. Segundo o que vimos naquele episódio, o preço promocional ia até trinta de novembro e depois dobrava. Vale confirmar na tabela oficial do Google, porque a gente não verificou nenhuma novidade sobre isso.
+
+RAFA: Então o recado para o cliente é...
+
+CAMILA: Insight para levar ao cliente: faça um inventário dos modelos em produção, com a data de desligamento de cada um. Pergunte quem acompanha esses avisos e se existe teste automático para rodar quando o modelo muda, porque troca de modelo é mudança de sistema, não só de fornecedor.
+
+RAFA: Agora engenharia de software. Lembra do agente de testes que foi parar na rede de uma empresa rival, que a gente comentou no começo do mês?
+
+CAMILA: Lembro. E uma notícia desta semana conversa com aquela. A Together AI lançou, no dia vinte e cinco, uma ferramenta de código aberto chamada Hurdle, para testar como o Claude Code e o Codex usam APIs, documentação e ferramentas de desenvolvimento. Quem noticiou foi a eWeek, no dia vinte e sete.
+
+RAFA: Hurdle, tipo obstáculo. Como funciona?
+
+CAMILA: Ela dá tarefas ao agente e avalia o resultado de três jeitos: verificações de código, travas que bloqueiam ações proibidas e um modelo de IA que faz o papel de juiz, seguindo uma lista de critérios. É uma IA corrigindo a prova de outra.
+
+RAFA: Legal. Mas o que me chamou atenção foram os avisos.
+
+CAMILA: Pois é. Segundo a eWeek, se você roda no seu computador, o agente começa direto na sua máquina, sem as travas, e pode acessar seus arquivos e suas credenciais reais. Mesmo em ambiente isolado, ele alcança qualquer API permitida, a não ser que você configure as travas. A Together recomenda credenciais exclusivas, com pouco saldo. E ainda não há avaliação independente da ferramenta.
+
+RAFA: Ou seja, a ferramenta que testa o agente carrega o mesmo risco do agente. Qual é o recado?
+
+CAMILA: Insight para levar ao cliente: teste de agente de código é projeto de segurança, não só de qualidade. Pergunte onde os testes rodam, com que credenciais e o que impede o agente de tocar em algo que não devia. Credencial de teste tem que ser descartável.
+
+RAFA: Falando em custo, uma de bastidor. No dia vinte e nove, o AI Weekly relatou um caso no GitHub do Antigravity CLI, do Google, em que um usuário mostrou que um agente personalizado consumia cerca de quatro vezes mais cota do Gemini por token do que o agente padrão.
+
+CAMILA: Cota é o limite de uso que o plano permite, por semana ou por janela de cinco horas. E o mantenedor do Google, na sexta, vinte e sete, fechou o chamado dizendo que é intencional, não regressão. O usuário diz que isso não estava nas notas da versão. O número de quatro vezes, aliás, é de quem reportou.
+
+RAFA: E o que o Google recomendou?
+
+CAMILA: Colocar as instruções em arquivos de regras, como o AGENTS ponto md, ou em skills, para ficar na tarifa do agente padrão. Lembra da conversa da Sierra? Cobrar por token, por cota ou por resultado muda tudo, e aqui a conta mudou por configuração. Reforça aquele primeiro insight.
+
+RAFA: A aula de FinOps saiu de graça.
+
+CAMILA: FinOps, para quem não conhece, é a prática de acompanhar e controlar o gasto com nuvem e com IA, junto com as equipes que consomem.
+
+RAFA: Agora uma ligada ao que a gente falou semana passada, do Gemini no Mac que clica e digita. Saiu um benchmark novo, o OS-Omni, relatado pelo AI Weekly no dia vinte e sete, com um artigo no Hugging Face.
+
+CAMILA: Benchmark é uma prova padronizada para comparar modelos. Esse tem trezentas tarefas em Windows, Ubuntu, macOS, iOS, Android e web, com em média sessenta e sete passos por tarefa, contra quinze no OSWorld, outro teste conhecido. São tarefas mais longas, mais parecidas com trabalho de verdade.
+
+RAFA: E o resultado?
+
+CAMILA: Segundo o resumo, o Claude Opus cinco ponto cinco acerta cerca de sessenta e oito por cento, contra setenta e sete dos humanos. O Gemini quatro Argon chega a quase noventa e seis por cento no Linux, mas fica em cerca de dezenove no iOS. Esses números vêm do agregador, a gente não abriu o artigo.
+
+RAFA: Quer dizer que agente que usa o computador não é igual em todo lugar.
+
+CAMILA: Exato. Depende muito da plataforma.
+
+RAFA: Recado?
+
+CAMILA: Insight para levar ao cliente: se ele quer automatizar tarefas na tela, peça um piloto por plataforma, com as tarefas reais dele, em vez de aceitar nota geral de benchmark. Pergunte em que sistemas e aplicativos o processo roda e qual taxa de erro ele tolera.
+
+RAFA: Rapidinha de segurança. A BeevR, um blog de consultoria, relatou duas vulnerabilidades nos servidores de referência do MCP, os de buscar páginas e de git, entre onze e vinte e três de novembro.
+
+CAMILA: Servidor de referência é o exemplo oficial que muita gente copia. Uma das falhas deixava driblar a proteção contra SSRF, que é fazer o servidor acessar endereços internos que não deveria. A BeevR diz que a gravidade é de baixa a média, com nota três ponto um no GitHub para uma delas, e que alguns agregadores exageraram chamando de crítica. É fonte de consultoria, então vale conferir os avisos oficiais.
+
+RAFA: Fica o lembrete: exemplo não é produção.
+
+CAMILA: Isso mesmo.
+
+RAFA: Agora o que eu prometi lá no começo: o Google respondeu. Em vinte e cinco de novembro, num post no blog do Google Cloud, a empresa apresentou controles para agentes no Workspace e no Cloud.
+
+CAMILA: Vou por partes. Primeiro, os servidores MCP do Workspace, para Gmail, Drive, Docs, Planilhas, Slides, Agenda, Chat e Tarefas, estão disponíveis para todos, e uma ferramenta de linha de comando também. MCP, lembrando, é o padrão que deixa o agente usar ferramentas de forma organizada.
+
+RAFA: E o que muda na prática?
+
+CAMILA: Pelo post, ações sensíveis, como enviar e-mail ou mudar o compartilhamento no Drive, pedem confirmação do usuário. Cada chamada passa por verificação de permissão e de DLP, que é a prevenção contra vazamento de dados. E o agente usa uma identidade própria, com permissões mínimas.
+
+RAFA: Li no Help Net Security, de vinte e seis, que tem uma regra nova com data.
+
+CAMILA: Tem. Pelo aditivo de termos para ferramentas de IA do Workspace, agentes de IA deverão acessar por MCP ou pela linha de comando, e não pelas APIs REST. A aplicação técnica começa em primeiro de fevereiro de dois mil e vinte e sete, e a cobrança por cota, em primeiro de abril. Aplicativos convencionais continuam com REST.
+
+RAFA: E o que ainda é promessa?
+
+CAMILA: Aprovações com prazo de validade, restrições para o agente não ler certos e-mails ou pastas, e o usuário poder ver e revogar o acesso do agente. O post diz "em breve". E tudo isso é anúncio do próprio Google.
+
+RAFA: Então qual é a lição?
+
+CAMILA: Insight para levar ao cliente: o mercado caminha para agente com identidade própria, confirmação humana e uma porta de entrada única, como o MCP. Pergunte quais integrações de agentes acessam o Workspace hoje por API direta e quem vai migrar antes de fevereiro.
+
+RAFA: E ainda no tema, a SailPoint soltou previsões de segurança de identidade para dois mil e vinte e sete. O Help Net Security publicou no dia vinte e sete.
+
+CAMILA: Duas coisas separadas. Os números vêm da pesquisa da própria SailPoint, sem metodologia divulgada: setenta e nove por cento das empresas teriam agentes em produção, e só dois por cento teriam controles de identidade pensados para eles.
+
+RAFA: Setenta e nove contra dois. Que distância.
+
+CAMILA: A empresa chama de "lacuna de quarenta para um". Mas é pesquisa de quem vende solução nessa área. A outra coisa são previsões: reguladores, conselhos e seguradoras cobrando prova de como a empresa governa agentes. Previsão não é fato.
+
+RAFA: E o recado, para o executivo que ouve isso?
+
+CAMILA: Insight para levar ao cliente: não espere a cobrança externa para saber quantos agentes existem. Pergunte se há inventário com dono, permissões e data de revisão de cada agente, e se dá para mostrar a um auditor quem autorizou o quê. Use o número da SailPoint como abertura de conversa, não como estatística de mercado.
+
+# Fechamento — O que levar para os clientes
+
+RAFA: Camila, se um executive partner tiver cinco minutos antes de falar com o cliente, o que ele leva?
+
+CAMILA: Quatro coisas. Primeira: modelo e preço mudam por fora do controle do cliente. Pergunte quais modelos em produção têm data de desligamento nos próximos noventa dias e como o fornecedor cobra: por token, por cota ou por resultado.
+
+CAMILA: Segunda: agentes de código e de teste mexem com credenciais reais. Pergunte onde os testes rodam e se as credenciais são descartáveis.
+
+CAMILA: Terceira: agente precisa de identidade, confirmação humana e porta de entrada única. Google e Microsoft apontam nessa direção. Pergunte quantos agentes existem, quem é dono de cada um e quais integrações vão precisar migrar.
+
+CAMILA: Quarta: desconfie de nota geral e de promessa. Peça piloto com tarefas reais, e, se o cliente publica conteúdo de IA na Europa, que confira a regra de divulgação. Tudo isso é leitura editorial do programa, baseada em fontes públicas.
+
+RAFA: E o sinal para acompanhar é o que a AWS anuncia nesta semana, e o que o Altman diz no palco.
+
+RAFA: Bom treino, e até segunda que vem.
+
+CAMILA: Até lá! E lembra que todos os links estão nas notas do episódio, no aplicativo.
